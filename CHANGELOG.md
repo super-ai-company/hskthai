@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.2 (2027-01-01)
+
+- More reliable listening in mock papers: if the audio cannot be played, the clock stops and you can try again. After a call, a long passage picks up near where it stopped.
+- On a phone without a Chinese voice, the daily set no longer keeps bringing back words you cannot hear.
+- Review dates follow the local calendar when you change time zone, a paper handed in blank no longer counts as a day of study, and the home page moves on to the new day at midnight.
+- The instructions of HSK 6 listening part 1 now match its questions, and one answer choice is complete.
+- A long list of mistakes opens faster, and the word search keeps what you typed.
+
 ## 1.1.1 (2026-12-31)
 
 - Pinyin of 一 corrected: yī in 星期一, 一楼 and 一年级; with its changed tone in 一步一步 and 大一号.
