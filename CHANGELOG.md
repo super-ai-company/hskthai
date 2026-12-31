@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.1 (2026-12-31)
+
+- Pinyin of 一 corrected: yī in 星期一, 一楼 and 一年级; with its changed tone in 一步一步 and 大一号.
+- Pinyin of 倒车 (to reverse a car) corrected in one question.
+- When you pick the word you hear, a character that can be read the same way is no longer among the wrong choices.
+
 ## 1.1.0 (2026-12-31)
 
 - Levels 5 to 9 added: 11,000 words, 70 mock papers and 4,440 questions in all.
