@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.3 (2027-01-01)
+
+- Pronunciation fixes: your phone's text-to-speech voice misreads 得 (děi) and 着 (zháo) in some sentences. Most of those sentences now play stored audio instead. The audio is computer-generated, and its pronunciation was checked by software.
+
 ## 1.1.2 (2027-01-01)
 
 - More reliable listening in mock papers: if the audio cannot be played, the clock stops and you can try again. After a call, a long passage picks up near where it stopped.
