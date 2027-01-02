@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.0 (2027-01-02)
+
+- Every level now has 20 mock papers instead of 10: 140 papers and 8,880 questions in all.
+- Chinese text at levels 5 to 9 now shows in one typeface.
+- The app opens faster.
+
 ## 1.1.3 (2027-01-01)
 
 - Pronunciation fixes: your phone's text-to-speech voice misreads 得 (děi) and 着 (zháo) in some sentences. Most of those sentences now play stored audio instead. The audio is computer-generated, and its pronunciation was checked by software.
